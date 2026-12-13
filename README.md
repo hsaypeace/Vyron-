@@ -45,3 +45,26 @@ Website: https://vyron0space.ai.studio/
 Think without boundaries. Build without limits.
 
 VYRON
+
+
+
+
+
+
+✦ Development & Credits
+
+Vyron was built using Vibe Coding — turning ideas into a working project with the help of AI tools.
+
+I'm sharing Vyron publicly to showcase the project, its vision, and what I've built. However, the source code and internal project files are not being shared.
+
+A special thank you to the AI tools that helped bring Vyron to life:
+
+1. Google AI Studio — Vibe coding and development.
+2. Claude — Development assistance and problem-solving.
+3. ChatGPT — Coding assistance, ideas, improvements, and guidance.
+
+All credits for AI assistance go to these tools and their respective creators.
+
+Vyron is an independent personal project, built through experimentation, creativity, and AI-assisted development.
+
+Built with ideas, curiosity, and AI.
