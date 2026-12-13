@@ -1,0 +1,88 @@
+✦ VYRON SPACE — INSTALLATION GUIDE
+
+Bring your Vyron workspace into Obsidian.
+
+This guide explains how to install the Vyron Space plugin, open the website inside Obsidian, and sign in using your Google account.
+
+1. Requirements
+
+Before starting, make sure you have:
+
+- Obsidian installed.
+- An existing Obsidian vault.
+- The website workspace plugin ZIP.
+- An internet connection.
+- A Google account.
+
+2. Download the Plugin
+
+1. Download the website workspace plugin ZIP from the project's GitHub Releases.
+2. Extract the downloaded ZIP
+
+3. Install the Plugin
+
+Open your Obsidian vault directory.
+
+Your Vault/
+└── .obsidian/
+    └── plugins/
+        └── website-workspace
+
+Follow these steps:
+
+1. Open your vault folder.
+2. Open ".obsidian".
+3. Open "plugins".
+4. Place the extracted "website workspace" folder inside it.
+
+Important: Do not create an extra nested "vyron-space" folder.
+
+4. Enable website workspace plaugin
+
+1. Open Obsidian.
+2. Navigate to Settings.
+3. Open Community plugins.
+4. Refresh the plugin list if necessary.
+5. Find website workspace.
+6. click on three dot and then click on setting put the website link in it
+7. Enable the plugin.
+
+5. Open Vyron
+
+website will get automatically download 
+
+6. Google Sign-In
+
+To sign in:
+
+1. Open Vyron Space inside Obsidian.
+2. Locate the Sign in ↗ button.
+3. Click the arrow button.
+4. You will get redirected to google to sign in 
+5. Select your Google account.
+6. Choose your Google account.
+7. click on return to obsidian.
+
+7. Troubleshooting
+
+Problem| Solution
+Plugin not appearing| Check the folder structure
+Website not loading| Check your internet connection
+Sign-in not working| Try the external browser
+Workspace outdated| Use Reload
+Buttons not responding| Check the website itself
+
+8. Important Information
+
+- Vyron requires an internet connection.
+- Google authentication is handled by the Vyron website.
+- Some website features may behave differently inside embedded browsers.
+- Never share your Google password or authentication tokens.
+
+9. it my first making something like if face some bug pls talk to me on discord server
+
+Welcome to Vyron.
+
+Your mind. Your space. Your universe.
+
+Website: https://vyron0space.ai.studio/
