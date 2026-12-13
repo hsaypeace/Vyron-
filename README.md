@@ -47,7 +47,7 @@ Think without boundaries. Build without limits.
 VYRON
 
 
-
+discord. https://discord.gg/qw9J87D4c
 
 
 
